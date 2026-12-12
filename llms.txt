@@ -2,9 +2,10 @@
 
 > Open-source native Windows 10/11 desktop application combining split-tunnel VPN (`sing-box`), built-in DPI bypass (`Zapret` / `WinDivert`), and a local Telegram WebSocket proxy (`TgWsProxy`) in one lightweight tray app.
 
-- **Official Website:** https://dyr00l.github.io/BLOKIROVKA/
-- **GitHub Repository:** https://github.com/dyr00l/BLOKIROVKA
-- **Latest Release (v0.2.2):** https://github.com/dyr00l/BLOKIROVKA/releases/latest
-- **Telegram:** https://t.me/BLOKIROVKA_APP
-- **Discord:** https://discord.gg/B86BVyqn6D
-- **License:** MIT
+## Links
+
+- [Official Website](https://dyr00l.github.io/BLOKIROVKA/): Interactive app preview, feature overview, and downloads
+- [GitHub Repository](https://github.com/dyr00l/BLOKIROVKA): Source code (Rust + egui) and releases
+- [Latest Release](https://github.com/dyr00l/BLOKIROVKA/releases/latest): Windows 10/11 x64 installer and portable archive
+- [Telegram Channel](https://t.me/BLOKIROVKA_APP): News and updates
+- [Discord Server](https://discord.gg/B86BVyqn6D): Community support
